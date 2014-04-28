@@ -1,0 +1,7 @@
+
+`mvn install:install-file -Dfile=mxgraph-core.jar -DgroupId=com.jgraph -DartifactId=mxgraph -Dversion=2.4.0.4 -Dpackaging=jar
+
+mvn install:install-file -Dfile=intrace-agent.jar -DgroupId=org.intrace -DartifactId=agent -Dversion=31 -Dpackaging=jar
+
+mvn install:install-file -Dfile=headlessInTraceClient.jar -DgroupId=org.intrace -DartifactId=headlessInTraceClient -Dversion=1.0 -Dpackaging=jar
+`
