@@ -2,6 +2,7 @@
 * 1.7 JDK
 * maven
 * Eclipse
+* Eclipse M2E Plugin
 
 ## Step 1 - Local Repo
 Eventually, I'll try to get these into a Maven central repository, but for now you need to manually add these three jar files to your local Maven repository:
@@ -46,3 +47,8 @@ Eventually, I'll try to get these into a Maven central repository, but for now y
 `INFO: Starting ProtocolHandler ["http-bio-8080"]`
 * Open a browser to ```http://localhost:8080/wuqiSpank```
 
+## Step 3 - Eclipse
+Open Eclipse.
+Choose File / Import / Existing Maven Project
+Point to WUQISPANK_HOME/wuqispank-master
+ 
