@@ -67,7 +67,7 @@ Tests run: 70, Failures: 0, Errors: 0, Skipped: 1
 [INFO] ------------------------------------------------------------------------
 ```
 
-## Step 4 - Start the wuqiSpank web application
+## Step 3 - Start the wuqiSpank web application
 Step 3, above, creates wuqiSpank.jar in WUQISPANK_HOME/wuqispank-master/wuqiSpank/target.
 
 1. Copy wuqiSpank.jar to the machine where your JDBC webapp is running.
