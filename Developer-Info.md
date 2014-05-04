@@ -1,5 +1,4 @@
 Here are instructions for building and launching wuqiSpank.
-You may perform Step 3 before Step 2 -- works either way.
 
 ## Prerequisites
 * 1.7 JDK (required to get ConcurrentLinkedDeque)
@@ -16,7 +15,8 @@ Currently, your JDBC webapp and the wuqiSpank webapp must run on the same machin
 * Step 1: Configure your JDBC webapp with a -D parameter to load the InTrace agent jar file.
 * Step 2: Build wuqiSpank.jar
 * Step 3: Start the wuqiSpank webapp with "java -jar wuqiSpank.jar".  This must run on the same machine as your JDBC webapp.  8080 is the default port.
-* Step 4: Use a browser to view view the graphical SQL traces.
+* Step 4: Use a browser to view the graphical SQL traces.
+* Step 5: Import the wuqiSpank pom.xml into Eclipse so you can make code changes and re-build.
 
 ## Step 1 -- InTrace Agent
 1. Download [this file](http://intracesite.appspot.com/files/intrace-agent.jar) to a folder on the machine where you JDBC webapp runs.  
@@ -38,7 +38,7 @@ Eventually, I'll try to get these into a Maven central repository, but for now y
 1. Open a browser to ```https://github.com/eostermueller/wuqispank``` and "Download ZIP" (bottom right of page).
 1. Unzip the file to new folder that we'll refer to as WUQISPANK_HOME
 1. cd to ```WUQISPANK_HOME/wuqispank-master/wuqiSpank```
-1. ```mvn test``` should get you this output:
+1. ```mvn test``` should produce this output:
 
 ```
 Results :
@@ -53,7 +53,7 @@ Tests run: 70, Failures: 0, Errors: 0, Skipped: 1
 [INFO] Final Memory: 11M/226M
 [INFO] ------------------------------------------------------------------------
 ```
-1. ```mvn package``` should get you this output:
+1. ```mvn package``` should produce this output:
 
 ```
 [INFO] 
@@ -86,12 +86,9 @@ INFO: Starting ProtocolHandler ["http-bio-8080"]
 
 ## Step 4 - User Browser to view graphical traces of JDBC SQL.
 
-Open a browser to ```http://myserver.com:8080/wuqiSpank```
+Open a browser to ```http://myserver.com:8080/wuqiSpank```, where myserver.com is the machine where ```java -jar wuqiSpank.jar``` is running.
 
 ## Step 5 - Eclipse
 Open Eclipse.
 Choose File / Import / Existing Maven Project
 Point to WUQISPANK_HOME/wuqispank-master
- 
-## TODO
-Still need instructions for how to download / install the intrace-agent.jar
