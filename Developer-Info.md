@@ -1,3 +1,6 @@
+Here are instructions for building and launching wuqiSpank.
+You may perform Step 3 before Step 2 -- works either way.
+
 ## Prerequisites
 * 1.7 JDK
 * maven
