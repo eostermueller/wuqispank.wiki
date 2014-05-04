@@ -19,7 +19,7 @@ Currently, your JDBC webapp and the wuqiSpank webapp must run on the same machin
 * Step 5: Import the wuqiSpank pom.xml into Eclipse so you can make code changes and re-build.
 
 ## Step 1 -- InTrace Agent
-1. Download [this file](http://intracesite.appspot.com/files/intrace-agent.jar) to a folder on the machine where you JDBC webapp runs.  
+1. Download [this file](http://intracesite.appspot.com/files/intrace-agent.jar) to a folder on the machine where your JDBC webapp runs.  
 1. Add this parameter to your JDBC webapp:
 ```
 -Dc:/myStuff/intrace-agent.jar[gzip-true
