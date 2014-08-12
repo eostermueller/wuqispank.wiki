@@ -3,13 +3,13 @@ The parameters below can be configured in the [wuqiSpank web.xml file](Getting S
 # JDBC Driver <a id="jdbc_driver"></a>
 This specifies which JDBC driver wuqiSpank will trace (by default, Oracle 11g is configured):
 ```
-  <context-param>
-        <param-name>org.headlessintrace.jdbc.IJdbcProvider</param-name>
-        <param-value> [ add value from the name column below ] </param-value>
-    </context-param>
+<context-param>
+     <param-name>org.headlessintrace.jdbc.IJdbcProvider</param-name>
+     <param-value>[choose a JdbcProviderClass]</param-value>
+</context-param>
 ```
 
-Name    | Tested With | Notes
+JdbcProviderClass    | Tested With | Notes
 --------|-----------|-----------
 ```org.headlessintrace.jdbc.OracleProvider```|11g|Default configuration
 ```org.headlessintrace.jdbc.MySqlProvider```|5.1.31|
