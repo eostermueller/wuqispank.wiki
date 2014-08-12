@@ -13,7 +13,7 @@ NOTE:  All steps must be performed on the machine running the Java JDBC web app 
 
 5. View wuqiSpank graphical traces by pointing browser to http://myserver.com:8080/wuqiSpank
 
-# Configure
+# Configure <a id="config"></a>
 Currently, wuqiSpank parameters are stored in this file:
 
 ```
