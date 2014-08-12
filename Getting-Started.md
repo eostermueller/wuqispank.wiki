@@ -1,0 +1,26 @@
+# Install
+NOTE:  All steps must be performed on the machine running the Java JDBC web app to be traced ("myserver.com" is used in this example).  
+1) Download [intrace-agent.jar](http://intracesite.appspot.com/files/intrace-agent.jar)
+2) Using path of the file downloaded above, add the following JVM parameter to the Java JDBC web app to be traced:  
+```
+-javaagent:c:\mypath\intrace-agent.jar=[gzip-true[exit-stack-trace-true
+```
+3) Download wuqiSpank-0.01.jar (green button below).
+4) Launch wuqiSpank web app by running "java -jar wuqiSpank-0.01.jar"
+5) View wuqiSpank graphical traces by pointing browser to http://myserver.com:8080/wuqiSpank
+
+# Configure
+Currently, wuqiSpank parameters are stored in ```.extract/webapps/wuqiSpank/WEB-INF/web.xml```.
+The ```.extract``` folder is created as a child folder when you launch ```java -jar wuqiSpank.jar``` and Tomcat unzips itself onto the file system [documentation](https://tomcat.apache.org/maven-plugin-2.0/executable-war-jar.html).  
+The folder structure looks like this:
+```
+.extract/
+├── conf
+├── logs
+├── webapps
+│   ├── wuqiSpank
+│   │   ├── WEB-INF
+│   │   │   ├── classes
+│   │   │   └── lib
+└── work
+```
