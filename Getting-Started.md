@@ -16,7 +16,9 @@ NOTE:  All steps must be performed on the machine running the Java JDBC web app 
 # Configure
 Currently, wuqiSpank parameters are stored in this file:
 
-```.extract/webapps/wuqiSpank/WEB-INF/web.xml```
+```
+.extract/webapps/wuqiSpank/WEB-INF/web.xml
+```
 
 The ```.extract``` folder is created as a child folder when you launch ```java -jar wuqiSpank.jar``` and Tomcat unzips itself onto the file system [documentation](https://tomcat.apache.org/maven-plugin-2.0/executable-war-jar.html).  
 The folder structure looks like this:
