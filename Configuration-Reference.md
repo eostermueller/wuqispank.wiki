@@ -9,7 +9,7 @@ This specifies which JDBC driver wuqiSpank will trace (by default, Oracle 11g is
     </context-param>
 ```
 
-Name    | Tested With Version | Notes
+Name    | Tested With | Notes
 --------|-----------|-----------
 ```org.headlessintrace.jdbc.OracleProvider```|11g|Default configuration
 ```org.headlessintrace.jdbc.MySqlProvider```|5.1.31|
