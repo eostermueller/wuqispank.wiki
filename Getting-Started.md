@@ -7,7 +7,7 @@ NOTE:  All steps must be performed on the machine running the Java JDBC web app 
     ```
     -javaagent:c:\mypath\intrace-agent.jar=[gzip-true[exit-stack-trace-true
     ```
-3. Download wuqiSpank-0.01.jar (green button below).
+3. Download [wuqiSpank-0.01.jar](https://github.com/eostermueller/wuqispank/releases/download/Beta_0.01/wuqiSpank-0.01.jar).
 
 4. Launch wuqiSpank web app by running "java -jar wuqiSpank-0.01.jar"
 
