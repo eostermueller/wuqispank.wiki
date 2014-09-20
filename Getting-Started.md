@@ -26,9 +26,8 @@ JdbcProviderClass    | Tested With | Notes
 Configuration happens in a few different places.
 Documentation | Config Location | Notes
 --------|-----------|-----------
-[(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html) | Command line for starting the wuqiSpank web app| Example:  Add "-Dmaven.http.port=3333" to "java -jar wuqiSpank.jar" command to change the HTTP port wuqiSpank listens on.
-[(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | web.xml for the wuqiSpank web app | For example, there are settings here for deciding which JDBC driver wuqiSpank will trace (MySQL, Oracle, DB2, etc...)
-[(doc)](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters%20for%20intrace-agent.jar) | On the java command line for the SUT -- the JDBC web app you want to trace | 
+a | b | c
+
 
 ```
 .extract/webapps/wuqiSpank/WEB-INF/web.xml
