@@ -17,8 +17,8 @@ Except where noted, all steps below must be performed on the machine ("myserver.
 
 # Configure <a id="config"></a>
 
-Configuration happens in these three places:
-
+Advanced users might need [these things](Advanced Configuration).
+All configuration happens in the following three places:
 
 Documentation    | Program | Config Location | Notes
 --------|-----------|-----------|-----------
