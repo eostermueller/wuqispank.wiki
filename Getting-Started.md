@@ -16,11 +16,11 @@ NOTE:  All steps must be performed on the machine ("myserver.com" is used in thi
 6. View wuqiSpank Table Access Timelines by pointing browser to http://myserver.com:8080/wuqiSpank
 
 # Configure <a id="config"></a>
-
-* [(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html).  Need to change the HTTP port wuqiSpank listens on? Add "-Dmaven.http.port=3333" to "java -jar wuqiSpank.jar" command.
-* [(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) 
-Other wuqiSpank parameters, like the Vendor of the JDBC driver you want to trace, are stored in this file:
-
+Configuration happens in a few different places.
+Config Location | Documentation | Notes
+Command line for starting the wuqiSpank web app|[(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html)| Example:  Add "-Dmaven.http.port=3333" to "java -jar wuqiSpank.jar" command to change the HTTP port wuqiSpank listens on.
+web.xml for the wuqiSpank web app| [(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | For example, there are settings here for deciding which JDBC driver wuqiSpank will trace (MySQL, Oracle, DB2, etc...)
+On the java command line for the SUT -- the JDBC web app you want to trace | [(doc)](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters%20for%20intrace-agent.jar)
 ```
 .extract/webapps/wuqiSpank/WEB-INF/web.xml
 ```
