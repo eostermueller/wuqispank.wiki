@@ -26,22 +26,3 @@ Documentation    | Config Location | Notes
 [(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | wuqiSpank web app web.xml | Tells wuqiSpank which JDBC driver to trace.
 [(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html) | `java -jar` command for starting the wuqiSpank web app| From step 4, above.  By default, wuqiSpank web app receives browser requests on port 8080.  Use "-Dmaven.http.port=8079" to change port.
 
-### wuqiSpank web.xml
-
-```
-.extract/webapps/wuqiSpank/WEB-INF/web.xml
-```
-
-The above ```.extract``` folder is created as a child folder when you launch ```java -jar wuqiSpank.jar``` and Tomcat unzips itself onto the file system ([documentation](https://tomcat.apache.org/maven-plugin-2.0/executable-war-jar.html) ).
-The folder structure looks like this:
-```
-.extract/
-├── conf
-├── logs
-├── webapps
-│   ├── wuqiSpank
-│   │   ├── WEB-INF
-│   │   │   ├── classes
-│   │   │   └── lib
-└── work
-```
