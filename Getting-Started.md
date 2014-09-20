@@ -18,10 +18,6 @@ NOTE:  All steps must be performed on the machine ("myserver.com" is used in thi
 # Configure <a id="config"></a>
 Documentation    | Config Location | Notes
 --------|-----------|-----------
-a|b|c
-```org.headlessintrace.jdbc.OracleProvider```|11g|Default configuration
-```org.headlessintrace.jdbc.MySqlProvider```|5.1.31|
-```org.headlessintrace.jdbc.HsqldbProvider```|1.8.0.10|
 [(doc)](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters%20for%20intrace-agent.jar) | On the java command line for the SUT -- the JDBC web app you want to trace | 
 [(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | web.xml for the wuqiSpank web app | For example, there are settings here for deciding which JDBC driver wuqiSpank will trace (MySQL, Oracle, DB2, etc...)
 [(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html) | Command line for starting the wuqiSpank web app| Example:  Add "-Dmaven.http.port=3333" to "java -jar wuqiSpank.jar" command to change the HTTP port wuqiSpank listens on.
