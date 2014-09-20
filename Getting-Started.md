@@ -1,4 +1,4 @@
-# Install
+# Install and Run
 NOTE:  All steps must be performed on the machine ("myserver.com" is used in this example) running the Java JDBC web app that you want to trace.
 
 1. Download [intrace-agent.jar](http://intracesite.appspot.com/files/intrace-agent.jar).
@@ -16,7 +16,10 @@ NOTE:  All steps must be performed on the machine ("myserver.com" is used in thi
 6. View wuqiSpank Table Access Timelines by pointing browser to http://myserver.com:8080/wuqiSpank
 
 # Configure <a id="config"></a>
-Currently, wuqiSpank parameters are stored in this file:
+
+* [(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html).  Need to change the HTTP port wuqiSpank listens on? Add "-Dmaven.http.port=3333" to "java -jar wuqiSpank.jar" command.
+* [(dod)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) 
+Other wuqiSpank parameters, like the Vendor of the JDBC driver you want to trace, are stored in this file:
 
 ```
 .extract/webapps/wuqiSpank/WEB-INF/web.xml
