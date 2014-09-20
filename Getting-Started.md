@@ -20,9 +20,9 @@ NOTE:  All steps must be performed on the machine ("myserver.com" is used in thi
 Configuration happens in these three places:
 
 
-Documentation    | Config Location | Notes
+Documentation    | Program |Config Location | Notes
 --------|-----------|-----------
-[(doc)](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters%20for%20intrace-agent.jar) | On the java command line for the JDBC web app you want to trace | From step 2, above. Use the entire `-javaagent` parm from above section.
-[(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | wuqiSpank web app web.xml | Tells wuqiSpank which JDBC driver to trace.
-[(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html) | `java -jar` command for starting the wuqiSpank web app| From step 4, above.  By default, wuqiSpank web app receives browser requests on port 8080.  Use "-Dmaven.http.port=8079" to change port.
+[(doc)](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters%20for%20intrace-agent.jar) | JDBC web app you want to trace | java command line | From step 2, above. Use the entire `-javaagent` parm from above section.
+[(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | wuqiSpank web app | web.xml | Tells wuqiSpank which JDBC driver to trace.
+[(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html) | wuqiSpank web app | `java -jar` command line | From step 4, above.  By default, wuqiSpank web app receives browser requests on port 8080.  Use "-Dmaven.http.port=8079" to change port.
 
