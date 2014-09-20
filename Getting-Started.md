@@ -22,7 +22,7 @@ Configuration happens in these three places:
 
 Documentation    | Config Location | Notes
 --------|-----------|-----------
-[(doc)](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters%20for%20intrace-agent.jar) | On the java command line for the JDBC web app you want to trace | 
+[(doc)](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters%20for%20intrace-agent.jar) | On the java command line for the JDBC web app you want to trace | Use the entire `-javaagent` parm from above section.
 [(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | wuqiSpank web app web.xml | Tells wuqiSpank which JDBC driver to trace.
 [(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html) | Command line for starting the wuqiSpank web app| By default, wuqiSpank web app receives browser requests on port 8080.  Use "-Dmaven.http.port=8079" to change port.
 
