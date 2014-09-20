@@ -1,5 +1,5 @@
 Need to make a wuqiSpank config change?
-The parameters below can be configured in the [wuqiSpank web.xml file](Getting Started).
+The parameters below can be configured in the [wuqiSpank web.xml file](Getting-Started#configure-).
 # JDBC Driver <a id="jdbc_driver"></a>
 This specifies which JDBC driver wuqiSpank will trace (by default, Oracle 11g is configured):
 ```
