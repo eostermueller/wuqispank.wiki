@@ -1,5 +1,5 @@
 # Install
-NOTE:  All steps must be performed on the machine running the Java JDBC web app to be traced ("myserver.com" is used in this example).
+NOTE:  All steps must be performed on the machine ("myserver.com" is used in this example) running the Java JDBC web app that you want to trace.
 
 1. Download [intrace-agent.jar](http://intracesite.appspot.com/files/intrace-agent.jar).
 
