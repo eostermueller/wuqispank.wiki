@@ -11,7 +11,9 @@ NOTE:  All steps must be performed on the machine ("myserver.com" is used in thi
 
 4. Launch wuqiSpank web app by running "java -jar wuqiSpank-0.01.jar"
 
-5. View wuqiSpank graphical traces by pointing browser to http://myserver.com:8080/wuqiSpank
+5. Exercise your JDBC web application, so wuqiSpank has some SQL to review.
+
+6. View wuqiSpank Table Access Timelines by pointing browser to http://myserver.com:8080/wuqiSpank
 
 # Configure <a id="config"></a>
 Currently, wuqiSpank parameters are stored in this file:
