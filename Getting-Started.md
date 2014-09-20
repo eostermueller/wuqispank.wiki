@@ -18,7 +18,7 @@ NOTE:  All steps must be performed on the machine ("myserver.com" is used in thi
 # Configure <a id="config"></a>
 
 * [(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html).  Need to change the HTTP port wuqiSpank listens on? Add "-Dmaven.http.port=3333" to "java -jar wuqiSpank.jar" command.
-* [(dod)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) 
+* [(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) 
 Other wuqiSpank parameters, like the Vendor of the JDBC driver you want to trace, are stored in this file:
 
 ```
