@@ -17,7 +17,7 @@ NOTE:  All steps must be performed on the machine ("myserver.com" is used in thi
 
 # Configure <a id="config"></a>
 Configuration happens in a few different places.
-Config Location | Documentation | Notes
+Documentation|Config Location|Notes
 ---|---|---
 [(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html)|Command line for starting the wuqiSpank web app| Example:  Add "-Dmaven.http.port=3333" to "java -jar wuqiSpank.jar" command to change the HTTP port wuqiSpank listens on.
 [(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | web.xml for the wuqiSpank web app| For example, there are settings here for deciding which JDBC driver wuqiSpank will trace (MySQL, Oracle, DB2, etc...)
