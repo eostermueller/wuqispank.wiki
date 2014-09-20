@@ -16,8 +16,9 @@ NOTE:  All steps must be performed on the machine ("myserver.com" is used in thi
 6. View wuqiSpank Table Access Timelines by pointing browser to http://myserver.com:8080/wuqiSpank
 
 # Configure <a id="config"></a>
-JdbcProviderClass    | Tested With | Notes
+Documentation    | Config Location | Notes
 --------|-----------|-----------
+a|b|c
 ```org.headlessintrace.jdbc.OracleProvider```|11g|Default configuration
 ```org.headlessintrace.jdbc.MySqlProvider```|5.1.31|
 ```org.headlessintrace.jdbc.HsqldbProvider```|1.8.0.10|
