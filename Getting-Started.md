@@ -28,7 +28,6 @@ Documentation    | Config Location | Notes
 
 Documentation | Config Location | Notes
 --------|-----------|-----------
-a | b | c
 
 
 ```
