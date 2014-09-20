@@ -1,5 +1,25 @@
-Need to make a wuqiSpank config change?
-The parameters below can be configured in the [wuqiSpank web.xml file](Getting-Started#configure-).
+# wuqiSpank web.xml Parameters
+
+### wuqiSpank web.xml
+The wuqiSpank web.xml is located here:
+```
+.extract/webapps/wuqiSpank/WEB-INF/web.xml
+```
+
+The above ```.extract``` folder is created as a child folder when you launch ```java -jar wuqiSpank.jar``` and Tomcat unzips itself onto the file system ([documentation](https://tomcat.apache.org/maven-plugin-2.0/executable-war-jar.html) ).
+The folder structure looks like this:
+```
+.extract/
+├── conf
+├── logs
+├── webapps
+│   ├── wuqiSpank
+│   │   ├── WEB-INF
+│   │   │   ├── classes
+│   │   │   └── lib
+└── work
+```
+
 # JDBC Driver <a id="jdbc_driver"></a>
 This specifies which JDBC driver wuqiSpank will trace (by default, Oracle 11g is configured):
 ```
