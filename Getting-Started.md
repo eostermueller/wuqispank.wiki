@@ -26,8 +26,6 @@ Documentation    | Config Location | Notes
 [(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | web.xml for the wuqiSpank web app | For example, there are settings here for deciding which JDBC driver wuqiSpank will trace (MySQL, Oracle, DB2, etc...)
 [(doc)](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/run-mojo.html) | Command line for starting the wuqiSpank web app| Example:  Add "-Dmaven.http.port=3333" to "java -jar wuqiSpank.jar" command to change the HTTP port wuqiSpank listens on.
 
-Documentation | Config Location | Notes
---------|-----------|-----------
 
 
 ```
