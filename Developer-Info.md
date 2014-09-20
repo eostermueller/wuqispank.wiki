@@ -5,7 +5,7 @@ Here are instructions for building and launching wuqiSpank.
 * [Maven](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 * Eclipse
 * [Eclipse M2E Plugin](http://www.himainc.com/files/m2e.pdf)
-Optional:  A JDBC application (normally a web application) that you want to trace.
+* A JDBC application (normally a web application like [Java PetStore](http://www.oracle.com/technetwork/java/index-136650.html)) that you want to trace.
 
 ## Overview
 These instructions will help you start the wuqiSpank webapp, so you can see graphical traces of your webapp's JDBC SQL.
