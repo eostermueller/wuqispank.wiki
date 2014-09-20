@@ -1,6 +1,3 @@
-# wuqiSpank web.xml Parameters
-
-### wuqiSpank web.xml
 The wuqiSpank web.xml is located here:
 ```
 .extract/webapps/wuqiSpank/WEB-INF/web.xml
