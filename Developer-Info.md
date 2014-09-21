@@ -55,7 +55,8 @@ To work with wuqiSpank in Eclipse, you'll need to first install the [Eclipse M2E
 
 Open Eclipse.
 Choose File / Import / Existing Maven Project
-Point to WUQISPANK_HOME/wuqispank-master
+Point this folder: 'WUQISPANK_HOME/wuqispank-master'
+
 I use this Eclipse version:
 ```
 Version: Kepler Service Release 2
