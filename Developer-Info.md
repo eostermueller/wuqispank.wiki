@@ -1,36 +1,19 @@
-Here are instructions for building and launching wuqiSpank.
+Here are instructions for building wuqiSpank.
+To install and run wuqiSpank, [go here](Getting-Started).
 
 ## Prerequisites
 * 1.7 JDK (required to get ConcurrentLinkedDeque)
 * [Maven](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
-* Eclipse
-* [Eclipse M2E Plugin](http://www.himainc.com/files/m2e.pdf)
-* A JDBC application (normally a web application like [Java PetStore](http://www.oracle.com/technetwork/java/index-136650.html)) that you want to trace.
+* Eclipse (Optional).
+* [Eclipse M2E Plugin](http://www.himainc.com/files/m2e.pdf) (Optional).
+* A JDBC application (normally a web application like [Java PetStore](http://www.oracle.com/technetwork/java/index-136650.html)) that you want to trace. (Optional).
 
-## Overview
-These instructions will help you start the wuqiSpank webapp, so you can see graphical traces of your webapp's JDBC SQL.
 
-Currently, your JDBC webapp and the wuqiSpank webapp must run on the same machine in separate JVMs.  Specifically, steps 1 and 3 must run on the same machine.
-
-* Step 1: Configure your JDBC webapp with a -D parameter to load the InTrace agent jar file.
-* Step 2: Build wuqiSpank.jar
-* Step 3: Start the wuqiSpank webapp with "java -jar wuqiSpank.jar".  This must run on the same machine as your JDBC webapp.  8080 is the default port.
-* Step 4: Use a browser to view the graphical SQL traces.
-* Step 5: Import the wuqiSpank pom.xml into Eclipse so you can make code changes and re-build.
-
-## Step 1 -- InTrace Agent
-1. Download [this file](http://intracesite.appspot.com/files/intrace-agent.jar) to a folder on the machine where your JDBC webapp runs.  
-1. Add this parameter to your JDBC webapp:
+### Add 'special' jar to Local Maven Repo
+To get around the following build error, email me at eostermueller a-t g-m-a-i-l d.o.t c#o#m, and I'll set you up with the last dependency you'll need.
 ```
--Dc:/myStuff/intrace-agent.jar[gzip-true
+ERROR] Failed to execute goal on project wuqiSpank-war: Could not resolve dependencies for project org.wuqiSpank:wuqiSpank-war:war:1: Could not find artifact com.github.eostermueller:graph-lib:jar:2.4.0.4 in central (http://repo.maven.apache.org/maven2) -> [Help 1]
 ```
-
-## Step 2 - Build wuqiSpank.jar
-
-### Add 'special' jars to Local Maven Repo
-Eventually, I'll try to get these into a Maven central repository, but for now you need to manually add these three jar files to your local Maven repository:
-* ```mvn install:install-file -Dfile=mxgraph-core.jar -DgroupId=com.jgraph -DartifactId=mxgraph-core -Dversion=2.4.0.4 -Dpackaging=jar```
-* ```mvn install:install-file -Dfile=intrace-agent.jar -DgroupId=org.intrace -DartifactId=agent -Dversion=31 -Dpackaging=jar```
 
 
 ### Build wuqiSpank.jar
