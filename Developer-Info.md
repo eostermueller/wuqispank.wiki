@@ -4,8 +4,6 @@ If you instead want to just install and run the pre-built wuqiSpank, [go here](G
 ## Prerequisites
 * 1.7 JDK (required to get ConcurrentLinkedDeque)
 * [Maven](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
-* Eclipse (Optional).
-* [Eclipse M2E Plugin](http://www.himainc.com/files/m2e.pdf) (Optional).
 * A JDBC application (normally a web application like [Java PetStore](http://www.oracle.com/technetwork/java/index-136650.html)) that you want to trace. (Optional).
 
 
@@ -55,10 +53,12 @@ Tests run: 70, Failures: 0, Errors: 0, Skipped: 1
 
 
 ## Eclipse
+To work with wuqiSpank in Eclipse, you'll need to first install the [Eclipse M2E Plugin](http://www.himainc.com/files/m2e.pdf).
+
 Open Eclipse.
 Choose File / Import / Existing Maven Project
 Point to WUQISPANK_HOME/wuqispank-master
-I use this version:
+I use this Eclipse version:
 ```
 Version: Kepler Service Release 2
 Build id: 20140224-0627
