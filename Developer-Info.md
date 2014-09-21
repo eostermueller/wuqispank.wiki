@@ -12,6 +12,7 @@ ERROR] Failed to execute goal on project wuqiSpank-war: Could not resolve depend
 Could not find artifact com.github.eostermueller:graph-lib:jar:2.4.0.4 in central (http://repo.maven.apache.org/maven2) -> [Help 1]
 ```
 To make the above error go away:
+
 1. Download [wuqiSpank-0.02.jar](https://github.com/eostermueller/wuqispank/releases/download/Beta_0.02/wuqiSpank-0.02.jar)
 2. Unzip wuqiSpank.war from wuqiSpank-0.02.jar
 3. Unzip graph-lib-2.4.0.4.jar from wuqiSpank.war (it's in WEB-INF/lib).
