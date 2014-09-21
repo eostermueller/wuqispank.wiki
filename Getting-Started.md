@@ -15,7 +15,7 @@ Except where noted, all steps below must be performed on the machine running the
 
 6. Exercise your JDBC web application, so wuqiSpank has some SQL to review.
 
-7. View wuqiSpank Table Access Timelines by pointing browser to http://myserver.com:8080/wuqiSpank
+7. On any machine you want, view wuqiSpank Table Access Timelines by pointing browser to http://myserver.com:8080/wuqiSpank
 
 # Configure <a id="config"></a>
 
