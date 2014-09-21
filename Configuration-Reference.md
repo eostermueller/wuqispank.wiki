@@ -22,7 +22,7 @@ This specifies which JDBC driver wuqiSpank will trace (by default, Oracle 11g is
 ```
 <context-param>
      <param-name>org.headlessintrace.jdbc.IJdbcProvider</param-name>
-     <param-value>[choose a JdbcProviderClass]</param-value>
+     <param-value>[choose a JdbcProviderClass from table below]</param-value>
 </context-param>
 ```
 
