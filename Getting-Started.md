@@ -11,7 +11,7 @@ Except where noted, all steps below must be performed on the machine running the
 
 4. If your app is not using Oracle 11g, [configure wuqiSpank](Configuration-Reference) with the JDBC driver you are using. 
 
-5. Launch wuqiSpank web app by running `java -jar wuqiSpank-0.02.jar`
+5. _**THIS REQUIRES JAVA 1.7**_.  Launch wuqiSpank web app by running `java -jar wuqiSpank-0.02.jar`.
 
 6. Exercise your JDBC web application, so wuqiSpank has some SQL to review.
 
