@@ -9,7 +9,7 @@ Except where noted, all steps below must be performed on the machine running the
     ```
 3. Download [wuqiSpank-0.02.jar](https://github.com/eostermueller/wuqispank/releases/download/Beta_0.02/wuqiSpank-0.02.jar).
 
-4. If your app is not using Oracle 11g, [configure wuqiSpank](Configuration-Reference) which JDBC driver you are using. 
+4. If your app is not using Oracle 11g, [configure wuqiSpank](Configuration-Reference) with the JDBC driver you are using. 
 
 5. Launch wuqiSpank web app by running `java -jar wuqiSpank-0.02.jar`
 
@@ -26,4 +26,4 @@ Documentation    | Program | Config Location | Notes
 --------|-----------|-----------|-----------
 [(doc)](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters%20for%20intrace-agent.jar) | JDBC web app you want to trace | java command line | From step 2, above. Use the entire `-javaagent` parm from above section.
 [(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | wuqiSpank web app | web.xml | Tells wuqiSpank which JDBC driver to trace.
- | wuqiSpank web app | `java -jar` command line | From step 4, above.  By default, wuqiSpank web app receives browser requests on port 8080.  Add "-httpPort=8079" to change port.
+ | wuqiSpank web app | `java -jar` command line | From step 5, above.  By default, wuqiSpank web app receives browser requests on port 8080.  Add "-httpPort=8079" to change port.
