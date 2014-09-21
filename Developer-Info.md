@@ -11,7 +11,11 @@ In its current state, building the repo will get your this error:
 ERROR] Failed to execute goal on project wuqiSpank-war: Could not resolve dependencies for project org.wuqiSpank:wuqiSpank-war:war:1: 
 Could not find artifact com.github.eostermueller:graph-lib:jar:2.4.0.4 in central (http://repo.maven.apache.org/maven2) -> [Help 1]
 ```
-To get around this, email me at eostermueller a-t g-m-a-i-l d.o.t c#o#m, and I'll set you up with the last dependency you'll need.  Then, you'll use this command to make the above error go away:
+To make the above error go away:
+1. Download [wuqiSpank-0.02.jar](https://github.com/eostermueller/wuqispank/releases/download/Beta_0.02/wuqiSpank-0.02.jar)
+2. Unzip wuqiSpank.war from wuqiSpank-0.02.jar
+3. Unzip graph-lib-2.4.0.4.jar from wuqiSpank.war (it's in WEB-INF/lib).
+4. Add graph-lib-2.4.0.4.jar to your local repo:
 ```
 mvn install:install-file -Dfile=graph-lib.jar -DgroupId=com.github.eostermueller -DartifactId=graph-lib -Dversion=2.4.0.4 -Dpackaging=jar
 ```
