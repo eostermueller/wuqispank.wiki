@@ -1,5 +1,5 @@
-Here are instructions for building wuqiSpank.
-To install and run wuqiSpank, [go here](Getting-Started).
+Here are instructions for building wuqiSpank yourself.
+If you instead want to just install and run wuqiSpank, [go here](Getting-Started).
 
 ## Prerequisites
 * 1.7 JDK (required to get ConcurrentLinkedDeque)
