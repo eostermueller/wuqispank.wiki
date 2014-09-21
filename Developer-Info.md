@@ -23,6 +23,7 @@ mvn install:install-file -Dfile=graph-lib.jar -DgroupId=com.github.eostermueller
 
 ### Build wuqiSpank.jar
 wuqiSpank.jar builds to `WUQISPANK_HOME/wuqispank-master/wuqiSpank/target`.  See [this link](Getting-Started) for how to run this little beast.
+
 1. Open a browser to ```https://github.com/eostermueller/wuqispank``` and "Download ZIP" (bottom right of page).
 1. Unzip the file to new folder that we'll refer to as WUQISPANK_HOME
 1. cd to ```WUQISPANK_HOME/wuqispank-master/wuqiSpank```
