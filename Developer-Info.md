@@ -10,11 +10,15 @@ If you instead want to just install and run the pre-built wuqiSpank, [go here](G
 
 
 ### Add 'special' jar to Local Maven Repo
-To get around the following build error, email me at eostermueller a-t g-m-a-i-l d.o.t c#o#m, and I'll set you up with the last dependency you'll need.
+In its current state, building the repo will get your this error:
 ```
-ERROR] Failed to execute goal on project wuqiSpank-war: Could not resolve dependencies for project org.wuqiSpank:wuqiSpank-war:war:1: Could not find artifact com.github.eostermueller:graph-lib:jar:2.4.0.4 in central (http://repo.maven.apache.org/maven2) -> [Help 1]
+ERROR] Failed to execute goal on project wuqiSpank-war: Could not resolve dependencies for project org.wuqiSpank:wuqiSpank-war:war:1: 
+Could not find artifact com.github.eostermueller:graph-lib:jar:2.4.0.4 in central (http://repo.maven.apache.org/maven2) -> [Help 1]
 ```
-
+To get around this, email me at eostermueller a-t g-m-a-i-l d.o.t c#o#m, and I'll set you up with the last dependency you'll need.  Then, you'll use this command to make the above error go away:
+```
+mvn install:install-file -Dfile=graph-lib.jar -DgroupId=com.github.eostermueller -DartifactId=graph-lib -Dversion=2.4.0.4 -Dpackaging=jar
+```
 
 ### Build wuqiSpank.jar
 1. Open a browser to ```https://github.com/eostermueller/wuqispank``` and "Download ZIP" (bottom right of page).
