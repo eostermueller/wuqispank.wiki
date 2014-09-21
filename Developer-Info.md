@@ -49,28 +49,13 @@ Tests run: 70, Failures: 0, Errors: 0, Skipped: 1
 [INFO] ------------------------------------------------------------------------
 ```
 
-## Step 3 - Start the wuqiSpank web application
-Step 3, above, creates wuqiSpank.jar in WUQISPANK_HOME/wuqispank-master/wuqiSpank/target.
 
-1. Copy wuqiSpank.jar to the machine where your JDBC webapp is running.
-
-1. Run ```java -jar target/wuqiSpank.jar```.  If the console appears to 'hang' with the following output, then the wuqiSpank web app is up and running.
-```
-********************************************************************
-*** WARNING: Wicket is running in DEVELOPMENT mode.              ***
-***                               ^^^^^^^^^^^                    ***
-*** Do NOT deploy to your live server(s) without changing this.  ***
-*** See Application#getConfigurationType() for more information. ***
-********************************************************************
-May 04, 2014 9:09:51 AM org.apache.coyote.AbstractProtocol start
-INFO: Starting ProtocolHandler ["http-bio-8080"]
-```
-
-## Step 4 - User Browser to view graphical traces of JDBC SQL.
-
-Open a browser to ```http://myserver.com:8080/wuqiSpank```, where myserver.com is the machine where ```java -jar wuqiSpank.jar``` is running.
-
-## Step 5 - Eclipse
+## Eclipse
 Open Eclipse.
 Choose File / Import / Existing Maven Project
 Point to WUQISPANK_HOME/wuqispank-master
+I use this version:
+```
+Version: Kepler Service Release 2
+Build id: 20140224-0627
+```
