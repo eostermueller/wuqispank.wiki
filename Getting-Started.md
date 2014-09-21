@@ -9,11 +9,13 @@ Except where noted, all steps below must be performed on the machine running the
     ```
 3. Download [wuqiSpank-0.02.jar](https://github.com/eostermueller/wuqispank/releases/download/Beta_0.02/wuqiSpank-0.02.jar).
 
-4. Launch wuqiSpank web app by running `java -jar wuqiSpank-0.02.jar`
+4. If your app is not using Oracle 11g, [configure wuqiSpank](Configuration-Reference) which JDBC driver you are using. 
 
-5. Exercise your JDBC web application, so wuqiSpank has some SQL to review.
+5. Launch wuqiSpank web app by running `java -jar wuqiSpank-0.02.jar`
 
-6. View wuqiSpank Table Access Timelines by pointing browser to http://myserver.com:8080/wuqiSpank
+6. Exercise your JDBC web application, so wuqiSpank has some SQL to review.
+
+7. View wuqiSpank Table Access Timelines by pointing browser to http://myserver.com:8080/wuqiSpank
 
 # Configure <a id="config"></a>
 
