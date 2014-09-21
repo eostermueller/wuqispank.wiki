@@ -4,8 +4,6 @@ If you instead want to just install and run the pre-built wuqiSpank, [go here](G
 ## Prerequisites
 * 1.7 JDK (required to get ConcurrentLinkedDeque)
 * [Maven](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
-* A JDBC application (normally a web application like [Java PetStore](http://www.oracle.com/technetwork/java/index-136650.html)) that you want to trace. (Optional).
-
 
 ### Add 'special' jar to Local Maven Repo
 In its current state, building the repo will get your this error:
