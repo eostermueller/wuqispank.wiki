@@ -53,3 +53,14 @@ The tricky part is discovering which classes in the JDBC driver .jar file work b
         <param-value>oracle.jdbc.driver.PhysicalConnection</param-value>
     </context-param>
 ```
+# Export Dir
+The only way to save your wuqiSpank traces to disk is by clicking the "Export to File" button.  Elsewise, the traces captured by inTrace will be lost when you restart the wuqiSpank web app.
+
+By default, exported traces are stored in the ```.extract/export-dir``` folder.
+You can change this by updating this configuration in web.xml (.extract/webapps/wuqiSpank/WEB-INF/web.xml):
+```
+<context-param>
+        <param-name>export-dir</param-name>
+        <param-value>c:/wuqiSpank/my-export-dir</param-value>
+</context-param>	
+```
