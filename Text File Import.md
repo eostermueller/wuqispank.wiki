@@ -1,0 +1,17 @@
+# Text File Import
+
+To import SQL statements from a simple text file into wuqiSpank:
+1) Add SQL to a text file with the .sqltxt extension.
+2) Delimit the SQL with semicolons
+3) Copy the file to the wuqiSpank [Export Dir](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference#export-dir).
+
+Optionally, if you have dozens or more SQL statements, add tildes (~) between a few of the SQL statements to create logical groups.
+
+# Supported Import Formats
+In all, wuqiSpank supports three import formats.
+
+| File Extension | Name   | Description |
+|----------------|--------|-------------|
+|*.sqltxt        | Raw SQL Text | Text files with SQL statements.  Semi-colons (;) delimit the SQL statements.  Tildes (~) delimit groups of SQL |
+|*.dtpp          | [DynaTrace](http://dynaTrace.com) PurePath XML| Copy and paste XML from DynaTrace PurePaths|
+|*.inTrace       | [inTrace](http://mchr3k.github.io/org.intrace/) event file| Capture raw event text from inTrace into a text file using the [\[out-file-true](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters-for-intrace-agent.jar#reference) parameter.  This is helpful for adding support for a new JDBC driver, other than the ones detailed [here](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference#jdbc-driver-).   |
