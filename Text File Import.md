@@ -5,6 +5,7 @@ To import SQL statements from a simple text file into wuqiSpank:
 1. Add SQL to a text file with the .sqltxt extension.
 2. Delimit the SQL with semicolons
 3. Copy the file to the wuqiSpank [Export Dir](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference#export-dir).
+4. Refresh your browser for your wuqiSpank URL: http://myserver.com:8080/wuqiSpank
 
 Optionally, if you have dozens or more SQL statements, add tildes (~) between a few of the SQL statements to create logical groups.
 
