@@ -1,21 +1,21 @@
-# Install and Run
-Except where noted, all steps below must be performed on the machine running the Java JDBC web app that you want to trace.  "myserver.com" is used in this example.
+# Step 1: Install and Run
 
-1. Download [wuqiSpank-0.02.jar](https://github.com/eostermueller/wuqispank/releases/download/Beta_0.02/wuqiSpank-0.02.jar).
+1. Download [wuqiSpank-0.02.jar](https://github.com/eostermueller/wuqispank/releases/download/Beta_0.02/wuqiSpank-0.02.jar) to your machine.
 
 2. _**THIS REQUIRES JAVA 1.7**_.  Launch wuqiSpank web app by running `java -jar wuqiSpank-0.02.jar`.
 
 3. On any machine you want, Test wuqiSpank by hitting this URL in your favorite browser: http://myserver.com:8080/wuqiSpank .  
 
-4. This will be a rather underwhelming experience -- until wuqiSpank has its hands on some SQL to graph -- read on.
+4. Nothing much to see, right?  Read on to Step 2 to feed SQL to wuqiSpank.
 
-### Feeding SQL to wuqiSpank
-There are two ways of feeding SQL to wuqiSpank, JDCB Tracing or Text File Import
+# Step 2: Feeding SQL to wuqiSpank
+If your SQL is not from a Java application use [Text File Import].
+Otherwise, wuqiSpank can capture/trace SQL statements from your JDBC app using the following instructions.
+For simplicity, these instructions assume that your JDBC app and the wuqiSpank you started above, are on the exact same machine, myserver.com.
 
-##### JDBC Tracing -- The Installation
-1. Download [intrace-agent.jar](http://intracesite.appspot.com/files/intrace-agent.jar).
+1. Download [intrace-agent.jar](http://intracesite.appspot.com/files/intrace-agent.jar) to myserver.com.
 
-2. Using path of the file downloaded above, add the following JVM parameter to the Java JDBC web app to be traced:  
+2. Using download path above, add the following JVM parameter to the Java JDBC web app to be traced:  
     ```
     -javaagent:c:\mypath\intrace-agent.jar=[gzip-true[exit-stack-trace-true
     ```
@@ -25,9 +25,6 @@ There are two ways of feeding SQL to wuqiSpank, JDCB Tracing or Text File Import
 
 5. View the Table Access Timelines at http://myserver.com:8080/wuqiSpank.
 
-##### Text File Import
-For non-java environments, just dump your SQL into a text file, place it in a special directory and view the Table Access Timelines at http://myserver.com:8080/wuqiSpank.
-See [here](Import SQL) for details.
 # Configure <a id="config"></a>
 
 Advanced users might need [these things](Advanced Configuration).
