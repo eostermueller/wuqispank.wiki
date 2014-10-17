@@ -1,6 +1,6 @@
 # Step 1: Install and Run
 
-1. Download [wuqiSpank-0.02.jar](https://github.com/eostermueller/wuqispank/releases/download/Beta_0.02/wuqiSpank-0.02.jar) to your machine.
+1. Download [wuqiSpank-0.02.jar](https://github.com/eostermueller/wuqispank/releases/download/Beta_0.02/wuqiSpank-0.02.jar) to your machine, assuming myserver.com
 
 2. _**THIS REQUIRES JAVA 1.7**_.  Launch wuqiSpank web app by running `java -jar wuqiSpank-0.02.jar`.
 
@@ -9,7 +9,8 @@
 4. Nothing much to see, right?  Read on to Step 2 to feed SQL to wuqiSpank.
 
 # Step 2: Feeding SQL to wuqiSpank
-If your SQL is not from a Java application use [Text File Import].
+If your SQL is not from a Java application use [Text File Import](Import SQL).
+
 Otherwise, wuqiSpank can capture/trace SQL statements from your JDBC app using the following instructions.
 For simplicity, these instructions assume that your JDBC app and the wuqiSpank you started above, are on the exact same machine, myserver.com.
 
