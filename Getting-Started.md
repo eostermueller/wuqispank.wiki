@@ -9,7 +9,7 @@
 4. Nothing much to see, right?  Read on to Step 2 to feed SQL to wuqiSpank.
 
 # Step 2: Feeding SQL to wuqiSpank
-If your SQL is not from a Java application use [Text File Import](Import SQL).
+If your SQL is not from a Java application use [Text File Import](Text File Import).
 
 Otherwise, wuqiSpank can capture/trace SQL statements from your JDBC app using the following instructions.
 For simplicity, these instructions assume that your JDBC app and the wuqiSpank you started above, are on the exact same machine, myserver.com.
