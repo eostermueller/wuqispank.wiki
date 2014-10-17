@@ -3,8 +3,7 @@
 1. Download [wuqiSpank-0.02.jar](https://github.com/eostermueller/wuqispank/releases/download/Beta_0.02/wuqiSpank-0.02.jar) to your machine, assuming myserver.com
 
 2. _**THIS REQUIRES JAVA 1.7**_.  Launch wuqiSpank web app by running  
-
-```java -jar wuqiSpank-0.02.jar```. This prompt/shell must remain open/running.
+`java -jar wuqiSpank-0.02.jar`. This prompt/shell will appear to 'hang' -- it must remain open/running.
 
 3. On any machine you want, Test wuqiSpank by hitting this URL in your favorite browser: http://myserver.com:8080/wuqiSpank .  
 
