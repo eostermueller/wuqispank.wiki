@@ -25,7 +25,7 @@ For simplicity, these instructions assume that your JDBC app and the wuqiSpank y
 
 4. Exercise your JDBC web application, so wuqiSpank has some SQL to review.
 
-5. View the Table Access Timelines at http://myserver.com:8080/wuqiSpank.
+5. View the Table Access Timelines at http://myserver.com:8080/wuqiSpank.  You must refresh your browser to see newly captured traces.
 
 # Configure <a id="config"></a>
 
