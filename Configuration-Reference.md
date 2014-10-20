@@ -54,7 +54,7 @@ The tricky part is discovering which classes in the JDBC driver .jar file work b
     </context-param>
 ```
 # Export Dir
-The only way to save your wuqiSpank traces to disk is by clicking the "Export to File" button.  Elsewise, the traces captured by inTrace will be lost when you restart the wuqiSpank web app.
+The only way to save your wuqiSpank traces to disk is by clicking the "Export to File" button.  Elsewise, _**the traces captured by inTrace will be lost**_ when you restart the wuqiSpank web app.
 
 By default, exported traces are stored in the ```export-dir``` folder, which is a child folder of the directory where you started wuqiSpank.  For instance, if you started wuqiSpank in this folder:
 ```
