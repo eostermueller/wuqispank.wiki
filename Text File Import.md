@@ -1,6 +1,8 @@
 # Text File Import
 
-To import SQL statements from a simple text file into wuqiSpank:
+wuqiSpank can capture/trace SQL from your Java/JDBC driver, as [detailed here](https://github.com/eostermueller/wuqispank/wiki/Getting-Started#step-2-feeding-sql-to-wuqispank).
+
+Don't use java?  No worries.  The following shows how to import SQL statements from a simple text file into wuqiSpank:
 
 1. Add SQL to a text file with the .sqltxt extension.
 2. Delimit the SQL with semicolons
