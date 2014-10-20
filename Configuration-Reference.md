@@ -56,7 +56,14 @@ The tricky part is discovering which classes in the JDBC driver .jar file work b
 # Export Dir
 The only way to save your wuqiSpank traces to disk is by clicking the "Export to File" button.  Elsewise, the traces captured by inTrace will be lost when you restart the wuqiSpank web app.
 
-By default, exported traces are stored in the ```.extract/export-dir``` folder.
+By default, exported traces are stored in the ```export-dir``` folder, which is a child folder of the directory where you started wuqiSpank.  For instance, if you started wuqiSpank in this folder:
+```
+c:\foo>java -jar wuqiSpank-?.??.jar
+```
+Then your export-dir will be in this location:
+```
+c:\foo\export-dir
+```
 You can change this by updating this configuration in web.xml (.extract/webapps/wuqiSpank/WEB-INF/web.xml):
 ```
 <context-param>
