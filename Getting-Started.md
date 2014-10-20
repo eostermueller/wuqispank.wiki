@@ -13,7 +13,7 @@
 If your SQL is not from a Java application use [Text File Import](Text File Import).
 
 Otherwise, wuqiSpank can capture/trace SQL statements from your JDBC app using the following instructions.
-For simplicity, these instructions assume that your JDBC app and the wuqiSpank you started above, are on the exact same machine, myserver.com.
+For simplicity, these instructions assume that your JDBC app and the wuqiSpank you started above are on the exact same machine, myserver.com.
 
 1. Download [intrace-agent.jar](http://intracesite.appspot.com/files/intrace-agent.jar) to myserver.com.
 
