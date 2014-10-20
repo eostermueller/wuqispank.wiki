@@ -9,6 +9,8 @@ To import SQL statements from a simple text file into wuqiSpank:
 
 Optionally, if you have dozens or more SQL statements, add tildes (~) between a few of the SQL statements to create logical groups.
 
+See below for detail on all three supported import formats.
+
 # Supported Import Formats
 In all, wuqiSpank supports three import formats.
 
