@@ -32,6 +32,7 @@ JdbcProviderClass    | Tested With | Notes
 ```org.headlessintrace.jdbc.MySqlProvider```|5.1.31|
 ```org.headlessintrace.jdbc.HsqldbProvider```|1.8.0.10|
 ```org.headlessintrace.jdbc.PostgresProvider```|9.2|
+```org.headlessintrace.jdbc.Db2Provider```|10.5|
 
 ### Roll Your Own <a id="roll_your_own">
 If your JDBC driver is not listed above, you can also add 'roll your own' support, as follows.
