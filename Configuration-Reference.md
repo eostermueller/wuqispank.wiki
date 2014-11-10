@@ -72,3 +72,14 @@ You can change this by updating this configuration in web.xml (.extract/webapps/
         <param-value>c:/wuqiSpank/my-export-dir</param-value>
 </context-param>	
 ```
+# Cache for Static Data
+Use this syntax in wuqiSpank web.xml:
+```
+<context-param>
+        <param-name>csv-tables-that-should-be-cached</param-name>
+        <param-value>physical_plant, product_cfg</param-value>
+</context-param>	
+```
+..to highlight the table names 'physical_plant' and 'product_cfg' in blue (blue like a slow moving glacier).
+Blue is wuqiSpank's 'reserved color' to indicate when a table with mostly 'static' data should be cached with a solution like EHCache.
+![static-blue](https://cloud.githubusercontent.com/assets/175773/4971824/583cb048-68a1-11e4-8463-18e84cd18cdc.png)
