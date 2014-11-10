@@ -27,6 +27,11 @@ For simplicity, these instructions assume that your JDBC app and the wuqiSpank y
 
 5. View the Table Access Timelines at http://myserver.com:8080/wuqiSpank.  You must refresh your browser to see newly captured traces.
 
+# Step 3: Table Classification Meeting
+wuqiSpank colors the background of certain tables to help developers remember the specicial needs of that kind of table.
+So before working with wuqiSpank, developers (and perhaps a DBA) should meet to decided these two things.
+1. Which tables should be cached because their data seldom changes?  [This page](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference#cache-for-static-data) details how to flag these 'static' tables as blue.
+2. Which tables are the most likely to grow large in production? [This page](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference#watch-for-growth-in-a-select-n1-table) details how to flag these 'growth' tables as red.  Developers should take extra care to minimize these queries to the largest tables.  Perhaps the largest 10% of all tables should be included in this list.
 # Configure <a id="config"></a>
 
 Advanced users might need [these things](Advanced Configuration).
