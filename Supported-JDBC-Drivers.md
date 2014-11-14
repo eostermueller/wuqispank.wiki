@@ -1,6 +1,6 @@
-wuqiSpank supports the following JDBC drivers.  Starting with release 0.07, no config changes are required to switch between drivers.  If you'd like to experiment with adding support for some other JDBC driver, start with [these instructions](https://github.com/eostermueller/wuqispank/wiki/Advanced-Configuration#roll-your-own-).
+wuqiSpank supports the following JDBC drivers.  Starting with release 0.07, no config changes are required to switch between drivers.  If you'd like to experiment with adding support for some other JDBC driver, or augmenting support for an existing driver, start with [these instructions](https://github.com/eostermueller/wuqispank/wiki/Advanced-Configuration#roll-your-own-).
 
-JdbcProviderClass    | Tested With | Notes
+JDBC Driver    | Tested With | Notes
 --------|-----------|-----------
 Oracle|11g|Default configuration
 MySQL|5.1.31|
