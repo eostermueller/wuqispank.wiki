@@ -2,8 +2,8 @@ wuqiSpank supports the following JDBC drivers.  Starting with release 0.07, no c
 
 JdbcProviderClass    | Tested With | Notes
 --------|-----------|-----------
-```org.headlessintrace.jdbc.OracleProvider```|11g|Default configuration
-```org.headlessintrace.jdbc.MySqlProvider```|5.1.31|
-```org.headlessintrace.jdbc.HsqldbProvider```|1.8.0.10|
-```org.headlessintrace.jdbc.PostgresProvider```|9.2|
-```org.headlessintrace.jdbc.Db2Provider```|10.5| Thanks to Craig Boyd for all the inTrace traces of activity from the DB2 JDBC driver.
+Oracle|11g|Default configuration
+MySQL|5.1.31|
+HSQLDB|1.8.0.10|
+PostGres|9.2|
+DB2|10.5| Thanks to Craig Boyd for all the inTrace traces of activity from the DB2 JDBC driver.
