@@ -1,4 +1,5 @@
 wuqiSpank (starting with 0.07) supports the following JDBC drivers.  No config changes are required to switch from one driver to a different one.  If you'd like to experiment with adding support for some other JDBC driver, start with [https://github.com/eostermueller/wuqispank/wiki/Advanced-Configuration#roll-your-own-](these instructions).
+
 JdbcProviderClass    | Tested With | Notes
 --------|-----------|-----------
 ```org.headlessintrace.jdbc.OracleProvider```|11g|Default configuration
