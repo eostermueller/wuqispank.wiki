@@ -25,7 +25,7 @@ For simplicity, these instructions assume that your JDBC app and the wuqiSpank y
 
 4. Exercise your JDBC web application, so wuqiSpank has some SQL to review.
 
-5. View the Table Access Timelines at http://myserver.com:8080/wuqiSpank.  You must refresh your browser to see newly captured traces.
+5. View the SQL Sequence Diagrams at http://myserver.com:8080/wuqiSpank.  You must refresh your browser to see newly captured traces.
 
 # Step 3: Table Classification Meeting
 wuqiSpank colors the background of certain tables to help developers remember the special needs of that kind of table.
