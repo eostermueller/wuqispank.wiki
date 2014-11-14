@@ -21,7 +21,7 @@ For simplicity, these instructions assume that your JDBC app and the wuqiSpank y
     ```
     -javaagent:c:\mypath\intrace-agent.jar=[gzip-true[exit-stack-trace-true
     ```
-3. Make sure the app you want to trace is using one of the [five supported JDBC drivers](Supported-JDBC-Drivers).
+3. Make sure the app you want to trace uses one of the [five supported JDBC drivers](Supported-JDBC-Drivers).
 
 4. Exercise your JDBC web application, so wuqiSpank has some SQL to review.
 
