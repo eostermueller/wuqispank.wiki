@@ -39,7 +39,7 @@ You can change this by updating this configuration in web.xml (.extract/webapps/
 Use this syntax in wuqiSpank web.xml:
 ```
 <context-param>
-        <param-name>csv-tables-that-should-be-cached</param-name>
+        <param-name>cached-tables</param-name>
         <param-value>physical_plant, product_cfg</param-value>
 </context-param>	
 ```
