@@ -50,7 +50,7 @@ Blue is wuqiSpank's 'reserved color' to indicate when a table with mostly 'stati
 Use this syntax in wuqiSpank web.xml:
 ```
 <context-param>
-        <param-name>csv-growth-tables</param-name>
+        <param-name>growth-tables</param-name>
         <param-value>big_ams</param-value>
 </context-param>	
 ```
