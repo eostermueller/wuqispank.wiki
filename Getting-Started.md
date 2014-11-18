@@ -36,11 +36,4 @@ So before working with wuqiSpank, developers (and perhaps a DBA) should meet to 
 2. Which tables are the most likely to grow large in production? [This page](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference#watch-for-growth-in-a-select-n1-table) details how to flag these 'growth' tables as red.  Developers should take extra care to minimize these queries to the largest tables.  Perhaps the largest 10% of all tables should be included in this list.
 # Configure <a id="config"></a>
 
-Advanced users might need [these things](Advanced Configuration).
-All configuration happens in the following three places:
-
-Documentation    | Program | Config Location | Notes
---------|-----------|-----------|-----------
-[(doc)](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters%20for%20intrace-agent.jar) | JDBC web app you want to trace | java command line | From step 2, above. Use the entire `-javaagent` parm from above section.
-[(doc)](https://github.com/eostermueller/wuqispank/wiki/Configuration-Reference) | wuqiSpank web app | web.xml | Tells wuqiSpank which JDBC driver to trace.
- | wuqiSpank web app | `java -jar` command line | From step 5, above.  By default, wuqiSpank web app receives browser requests on port 8080.  Add "-httpPort=8079" to change port.
+Be sure to check out wuqiSpank's [[Commonly Used Configuration]].
