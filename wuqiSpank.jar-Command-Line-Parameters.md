@@ -1,4 +1,9 @@
-When you launch ```java -jar wuqiSpank.jar [optional parameters]```, both the wuqiSpank war file and Tomcat unzip to a ```.extract``` folder (as a child of the current directory) and Tomcat launches the wuqiSpank webapp.  This wiki page documents the ```[optional parameters]``` supported when you invoke this command.
+When you launch 
+
+```
+java -jar wuqiSpank.jar [optional parameters]
+```
+both the wuqiSpank war file and Tomcat unzip to a ```.extract``` folder (as a child of the current directory) and Tomcat launches the wuqiSpank webapp.  This wiki page documents the ```[optional parameters]``` supported when you invoke this command.
 To show the command line parameters, type this at a prompt:
 ```
 java -jar wuqiSpank.jar --help
