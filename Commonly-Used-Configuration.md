@@ -7,7 +7,7 @@ The -httpPort parameter [documented here](https://github.com/eostermueller/wuqis
 The [[Getting Started]] instructions only support a minimal use case:  a single wuqiSpank instance traces SQL from a single WebApp co-located on the same machine.
 [These instructions](https://github.com/eostermueller/wuqispank/wiki/Reference-To-web.xml-Configuration#non-default-port-for-intrace-agentjar) detail wuqiSpank configuration for tracing from two different WebApps on the same machine.
 #### Trace SQL from WebApp on a Different Machine
-If wuqiSpank is deployed on one machine, use [these instructions](https://github.com/eostermueller/wuqispank/wiki/Reference-To-web.xml-Configuration#trace-remote-host) to configure it to listen to a WebApp with that is deployed on a separate machine.   No changes are required to the WebApp's configuration, other than those in Step #2-2 in the [[Getting Started]] guide.
+If wuqiSpank is deployed on one machine, use [these instructions](https://github.com/eostermueller/wuqispank/wiki/Reference-To-web.xml-Configuration#trace-remote-host) to configure it to listen to a WebApp with that is deployed on a separate machine.   No changes are required to the WebApp's configuration, other than the basic setup detailed in Step #2-2 in the [[Getting Started]] guide.
 
 #### Change Location of the Import/Export Directory
 When you launch wuqiSpank, be default it creates the folder ```export-dir``` as a child folder of the current directory.  Use [these instructions](https://github.com/eostermueller/wuqispank/wiki/Reference-To-web.xml-Configuration#export-dir) to configure a different location.  This folder is used for [[Text File Import]] and export.
