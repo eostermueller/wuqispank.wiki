@@ -44,7 +44,7 @@ Use this syntax in wuqiSpank web.xml:
         <param-value>physical_plant, product_cfg</param-value>
 </context-param>	
 ```
-..to highlight the table names 'physical_plant' and 'product_cfg' in blue (blue like a slow moving glacier).  See how the digit '4' is circled in blue, below?
+..to highlight the table names 'physical_plant' and 'product_cfg' in blue (blue like a slow moving glacier).  As shown, multiple tables must be separated by commas. See how the digit '4' is circled in blue, below?
 Blue is wuqiSpank's 'reserved color' to indicate when a table with mostly 'static' data should be cached with a solution like EHCache.  When a developer see a blue table, they must insure that all the queries to it are backed by an in-memory cache.
 ![static-blue](https://cloud.githubusercontent.com/assets/175773/4971824/583cb048-68a1-11e4-8463-18e84cd18cdc.png)
 # Watch for growth in a SELECT N+1 Table
@@ -52,7 +52,7 @@ Use this syntax in wuqiSpank web.xml:
 ```
 <context-param>
         <param-name>growth-tables</param-name>
-        <param-value>big_ams</param-value>
+        <param-value>big_ams, tran_hist</param-value>
 </context-param>	
 ```
 ..to highlight the table name 'big_ams' in red.  See how the digit '9' is circled in red, below?
