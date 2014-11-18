@@ -36,6 +36,47 @@ You can change this by updating this configuration in web.xml (.extract/webapps/
         <param-value>c:/wuqiSpank/my-export-dir</param-value>
 </context-param>	
 ```
+
+# Trace Remote Host
+By default, wuqiSpank tries to trace SQL from an intrace-agent.jar file that is listening on port 9123 (intrace default) on localhost.
+
+If instead, you want wuqiSpank to collect data from an intrace-agent.jar deployed on a separate machine, you'll need to specify that parameter as follows:
+```
+    <context-param>
+        <param-name>intrace-agent-host</param-name>
+        <param-value>otherserver.com</param-value>
+    </context-param>
+```
+# Non-default port for intrace-agent.jar
+```
+    <context-param>
+        <param-name>intrace-agent-port</param-name>
+        <param-value>9121</param-value>
+    </context-param>
+```
+Why would you ever use this?  To trace SQL from two different web applications on the same machine.  You will need two instances of wuqiSpank, one for each webApp.
+### WebApp #1
+Step 2-2 of the [[Getting Started]] instructions detail the intrace-agent.jar parameters.  To the end of that long parameter, add the following [as specified here](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters-for-intrace-agent.jar):
+```
+[serverport-9121
+```
+### wuqiSpank #1
+Create two folders, wuqiSpank-one and wuqiSpank-two.  You'll need one wuqiSpank for each webApp you want to trace.
+In ```wuqiSpank-one/.extract/webapps/wuqiSpank/WEB-INF/web.xml```
+set the intrace-agent-port to 9121 as detailed above.
+When you launch wuqiSpank.jar, append ```-httpPort 8121```.
+The browser url to see SQL from WebApp #1 will be ```http://localhost:8121/wuqiSpank```
+### WebApp #2
+Step 2-2 of the [[Getting Started]] instructions detail the intrace-agent.jar parameters.  To the end of that long parameter, add the following [as specified here](https://github.com/eostermueller/headlessInTraceClient/wiki/Parameters-for-intrace-agent.jar):
+```
+[serverport-9122
+```
+### wuqiSpank #2
+In ```wuqiSpank-two/.extract/webapps/wuqiSpank/WEB-INF/web.xml```
+set the intrace-agent-port to 9122 as detailed above.
+When you launch wuqiSpank.jar, append ```-httpPort 8122```.
+The browser url to see SQL from WebApp #1 will be ```http://localhost:8122/wuqiSpank```
+
 # Cache for Static Data
 Use this syntax in wuqiSpank web.xml:
 ```
