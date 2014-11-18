@@ -40,7 +40,7 @@ You can change this by updating this configuration in web.xml (.extract/webapps/
 # Trace Remote Host
 By default, wuqiSpank tries to trace SQL from an intrace-agent.jar file that is listening on port 9123 (intrace default) on localhost.
 
-If instead, you want wuqiSpank to collect data from an intrace-agent.jar deployed on a separate machine, you'll need to specify that parameter as follows:
+If instead, you want wuqiSpank to trace SQL from an intrace-agent.jar deployed on a separate machine, you'll need to specify that parameter as follows:
 ```
     <context-param>
         <param-name>intrace-agent-host</param-name>
