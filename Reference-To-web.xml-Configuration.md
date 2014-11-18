@@ -6,6 +6,7 @@ The wuqiSpank web.xml is located here:
 The above ```.extract``` directory is created as a child directory of the 'current directory' when you launch ```java -jar wuqiSpank.jar```. This is how Tomcat unzips itself onto the file system ([documentation](https://tomcat.apache.org/maven-plugin-2.0/executable-war-jar.html) ).
 The folder structure looks like this:
 ```
+export-dir
 .extract/
 ├── conf
 ├── logs
