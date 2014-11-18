@@ -8,7 +8,7 @@ This command:
 ```
 java -jar wuqiSpank.jar --help
 ```
-displays the following list of parameters, which are implemented by [this source file](http://svn.apache.org/repos/asf/tomcat/maven-plugin/trunk/tomcat7-war-runner/src/main/java/org/apache/tomcat/maven/runner/Tomcat7RunnerCli.java).  [This page](http://tomcat.apache.org/maven-plugin-2.2/tomcat7-maven-plugin/) details the dark magic used to create wuqiSpank.jar.  
+displays the following list of parameters, which are implemented by [this source file](http://svn.apache.org/repos/asf/tomcat/maven-plugin/trunk/tomcat7-war-runner/src/main/java/org/apache/tomcat/maven/runner/Tomcat7RunnerCli.java).  [This page](http://tomcat.apache.org/maven-plugin-2.2/tomcat7-maven-plugin/) details the dark magic used to assemble a self-extracting war file like wuqiSpank.jar.  
 ```
 usage: java -jar [path to your exec war jar]
  -ajpPort <ajpPort>                     ajp port to use
