@@ -61,7 +61,7 @@ Step 2-2 of the [[Getting Started]] instructions detail the intrace-agent.jar pa
 [serverport-9121
 ```
 ### wuqiSpank #1
-Create two folders, wuqiSpank-one and wuqiSpank-two.  You'll need one wuqiSpank for each webApp you want to trace.
+Create two folders, wuqiSpank-one and wuqiSpank-two and put a wuqiSpank jar file in each folder.  You'll need one wuqiSpank instance for each webApp you want to trace.
 In ```wuqiSpank-one/.extract/webapps/wuqiSpank/WEB-INF/web.xml```
 set the intrace-agent-port to 9121 as detailed above.
 When you launch wuqiSpank.jar, append ```-httpPort 8121```.
