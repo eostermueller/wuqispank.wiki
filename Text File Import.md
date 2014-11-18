@@ -10,7 +10,7 @@ Don't use java?  No worries.  The following shows how to import SQL statements f
 4. Refresh your browser for your wuqiSpank URL: http://myserver.com:8080/wuqiSpank
 
 When tracing from a live java application, all SQL from a single server round trip are grouped together.
-Optionally (and with .sqltxt only), you can get this same grouping by separating multiple statements with a tilde (~).  Each .sqltxt file can have multiple tildes.
+Optionally (and with .sqltxt only), you can get this same grouping with a .sqltxt file by separating multiple statements with a tilde (~).  Each .sqltxt file can have multiple tildes.
 
 See below for detail on all three supported import formats.
 
