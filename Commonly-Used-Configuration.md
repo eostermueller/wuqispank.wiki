@@ -13,4 +13,4 @@ If wuqiSpank is deployed on one machine, use [these instructions](https://github
 When you launch wuqiSpank, be default it creates the folder ```export-dir``` as a child folder of the current directory.  Use [these instructions](https://github.com/eostermueller/wuqispank/wiki/Reference-To-web.xml-Configuration#export-dir) to configure a different location.  This folder is used for [[Text File Import]] and export.
 
 #### Un-supported JDBC Driver
-[These instructions](https://github.com/eostermueller/wuqispank/wiki/Advanced-Configuration#roll-your-own-) detail how to add configuration to support JDBC drivers other than those in the [[Suported JDBC Drivers]] list.
+[These instructions](https://github.com/eostermueller/wuqispank/wiki/Advanced-Configuration#roll-your-own-) detail how to add configuration to support JDBC drivers other than those in the [[Supported JDBC Drivers]] list.
