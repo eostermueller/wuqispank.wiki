@@ -9,7 +9,8 @@ Don't use java?  No worries.  The following shows how to import SQL statements f
 3. Copy the file to the wuqiSpank [Export Dir](https://github.com/eostermueller/wuqispank/wiki/Reference-To-web.xml-Configuration#export-dir).
 4. Refresh your browser for your wuqiSpank URL: http://myserver.com:8080/wuqiSpank
 
-Optionally (with .sqltxt only), if you have dozens or more SQL statements, add tildes (~) between a few of the SQL statements to create logical groups.
+When tracing from a live java application, all SQL from a single server round trip are grouped together.
+Optionally (and with .sqltxt only), you can get this same grouping by separating multiple statements with a tilde (~).  Each .sqltxt file can have multiple tildes.
 
 See below for detail on all three supported import formats.
 
