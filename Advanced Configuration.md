@@ -37,8 +37,8 @@ The tricky part is discovering which classes in the JDBC driver .jar file work b
         <param-value>oracle.jdbc.OracleStatement</param-value>
     </context-param>
     <context-param>
-        <!-- Use commas in the following to trace multiple class names that implement java.sql.Connection -->
         <param-name>java.sql.Connection.implementors</param-name>
+        <!-- Use commas in the following to trace multiple class names that implement java.sql.Connection -->
         <param-value>oracle.jdbc.driver.PhysicalConnection</param-value>
     </context-param>
 ```
