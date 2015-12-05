@@ -104,16 +104,17 @@ Red is wuqiSpank's 'reserved color' to indicate when a table with data that is f
 The [Getting Started](Getting Started) page shows how to install your JDBC web app, wuqiSpank, InfluxDB and Grafana all on the same machine.  To move InfluxDB to a separate machine, you need to do the following:
 
 1. Install InfluxDB on the desired machine.  The [Getting Started](Getting Started) has a link to InfluxDB install instructions.
-2. Tell wuqiSpank the host/port of new InfluxDB by using the following parameters in wuqiSpank's web.xml file.  See instructions above for how to file the web.xml.
+
+2. Tell wuqiSpank the host/port of new InfluxDB by using the following parameters in wuqiSpank's web.xml file.  See instructions above for how to find the web.xml.
 ```
 	  <context-param>
 	  	<param-name>influxdb-host</param-name>
-	  	<param-value>localhost</param-value>
+	  	<param-value>someothermachine.com</param-value>
 	  </context-param>
 	  
 	  <context-param>
 	  	<param-name>influxdb-port</param-name>
-	  	<param-value>8086</param-value>
+	  	<param-value>8087</param-value>
 	  </context-param>	
 ```
-3. Tell Grafana the host/port of the new InfluxDB by browsing to Grafana at http://localhost:3000 and following [these instructions](http://docs.grafana.org/datasources/influxdb/).
+3. Tell Grafana the host/port of the new InfluxDB by browsing to your Grafana instance at http://localhost:3000 and following [these instructions](http://docs.grafana.org/datasources/influxdb/).
