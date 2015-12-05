@@ -27,7 +27,22 @@ For simplicity, these instructions assume that your JDBC app and the wuqiSpank y
 
 5. View the SQL Sequence Diagrams at http://myserver.com:8080/wuqiSpank.  You must refresh your browser to see newly captured traces.
 
-# Step 3: Table Classification Meeting
+# Step 3: SQL Performance
+After you finish the above instructions, wuqiSpank will show you SQL Sequence Diagrams, [like this](https://cloud.githubusercontent.com/assets/175773/7384195/864ce188-edf3-11e4-8435-b4af2654dc22.png).
+The following shows how to graph response time and throughput metrics for all SQL executed in your applications, [like this](https://cloud.githubusercontent.com/assets/175773/11609722/4bed6b8e-9b54-11e5-9707-7aa9490724b0.png).
+
+To simplify this doc, instructions assume that all four of the main components will all run on the same machine, using default port numbers.  Theses four components are:  the wuqiSpank web application, your SUT (system under test), InfluxDB and Grafana 
+
+[This doc](https://github.com/eostermueller/wuqispank/wiki/Reference-To-web.xml-Configuration) shows how to deploy these components on separate machines and change port numbers, in case you have a conflict.
+
+1. [Install InfluxDB](https://influxdb.com/docs/v0.9/introduction/installation.html).  Default port number: 8086.
+
+2. [Install Grafana](docs.grafana.org/installation/).  Default port number:  3000.
+
+3. This Grafana dashboard knows how to display response time & throughput data from the SQL metrics that wuqiSpank writes to InfluxDB.
+
+
+# Step 4: Table Classification Meeting
 wuqiSpank colors the background of certain tables to help developers remember the special needs of that kind of table.
 So before working with wuqiSpank, developers (and perhaps a DBA) should meet to decided these two things.
 
