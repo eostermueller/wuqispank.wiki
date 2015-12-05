@@ -99,3 +99,21 @@ Use this syntax in wuqiSpank web.xml:
 ..to highlight the table name 'big_ams' in red.  See how the digit '9' is circled in red, below?
 Red is wuqiSpank's 'reserved color' to indicate when a table with data that is frequently changing (INSERT included).  When a developer sees a red table, they must insure they they minimize queries to this table, because it will grow large, especially in production.
 ![dynamic-red](https://cloud.githubusercontent.com/assets/175773/4971821/507eba5e-68a1-11e4-9de8-0144b27a1129.png)
+
+# InfluxDB
+The [Getting Started](Getting Started) page shows how to install your JDBC web app, wuqiSpank, InfluxDB and Grafana all on the same machine.  To move InfluxDB to a separate machine, you need to do the following:
+
+1. Install InfluxDB on the desired machine.  The [Getting Started](Getting Started) has a link to InfluxDB install instructions.
+2. Tell wuqiSpank the host/port of new InfluxDB by using the following parameters in wuqiSpank's web.xml file.  See instructions above for how to file the web.xml.
+```
+	  <context-param>
+	  	<param-name>influxdb-host</param-name>
+	  	<param-value>localhost</param-value>
+	  </context-param>
+	  
+	  <context-param>
+	  	<param-name>influxdb-port</param-name>
+	  	<param-value>8086</param-value>
+	  </context-param>	
+```
+3. Tell Grafana the host/port of the new InfluxDB by browsing to Grafana at http://localhost:3000 and following [these instructions](http://docs.grafana.org/datasources/influxdb/).
