@@ -119,3 +119,20 @@ The [Getting Started](Getting Started) page shows how to install your JDBC web a
    ```
 
 3. Tell Grafana the host/port of the new InfluxDB by browsing to your Grafana instance at http://localhost:3000 and following [these instructions](http://docs.grafana.org/datasources/influxdb/).
+
+# Grafana
+The [Getting Started](Getting Started) page shows how to install your JDBC web app, wuqiSpank, InfluxDB and Grafana all on the same machine.  To move Grafana to a separate machine, you need to perform the instructions below.  Following these instructions achieves one very small thing:  it allows wuqiSpank to provide a link to the Grafana web application (which is not available yet).
+
+1. Install Grafana on the desired machine.  The [Getting Started](Getting Started) has a link to Grafana install instructions.
+
+2. Tell wuqiSpank the host/port of new Grafana by using the following parameters in wuqiSpank's web.xml file.  See instructions above for how to find the web.xml.
+   ```
+	<context-param>
+        <param-name>grafana-host</param-name>
+        <param-value>someothermachine.com</param-value>
+    </context-param>	
+	<context-param>
+        <param-name>grafana-port</param-name>
+        <param-value>3000</param-value>
+    </context-param>	
+   ```
