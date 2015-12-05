@@ -35,12 +35,15 @@ To simplify this doc, instructions assume that all four of the main components w
 
 [This doc](https://github.com/eostermueller/wuqispank/wiki/Reference-To-web.xml-Configuration) shows how to deploy these components on separate machines and change port numbers, in case you have a conflict.
 
-1. [Install InfluxDB](https://influxdb.com/docs/v0.9/introduction/installation.html).  Default port number: 8086.
+1. [Install InfluxDB](https://influxdb.com/docs/v0.9/introduction/installation.html).  Make sure the InfluxDB process is up and running on the default port, 8086.
 
-2. [Install Grafana](docs.grafana.org/installation/).  Default port number:  3000.
+2. [Install Grafana](docs.grafana.org/installation/).  Make sure the Grafana process is up and running on the default port, 3000.
 
-3. This Grafana dashboard knows how to display response time & throughput data from the SQL metrics that wuqiSpank writes to InfluxDB.
+3. Right click on [this link](https://raw.githubusercontent.com/eostermueller/wuqispank/master/wuqiSpank/src/main/resources/wuqiSpankSqlDash.json) to save a .json text file to your desktop.  
 
+4. Browse to your newly installed Grafana, which is at http://localhost:3000.  Use [these instructions](https://github.com/grafana/grafana/wiki/Export-Import-Dashboards) to import the above .json file into Grafana as a 'Dashboard.'
+
+5. You should now see SQL response time and throughput metrics [like this](https://cloud.githubusercontent.com/assets/175773/11609722/4bed6b8e-9b54-11e5-9707-7aa9490724b0.png).
 
 # Step 4: Table Classification Meeting
 wuqiSpank colors the background of certain tables to help developers remember the special needs of that kind of table.
