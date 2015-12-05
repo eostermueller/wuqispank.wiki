@@ -17,7 +17,7 @@ For simplicity, these instructions assume that your JDBC app and the wuqiSpank y
 
 1. Download [intrace-agent.jar](http://intracesite.appspot.com/files/intrace-agent.jar) to myserver.com.
 
-2. Using download path above, add the following JVM parameter to the Java JDBC web app to be traced:  
+2. If you downloaded intrace-agent.jar to c:\mypath, add the following JVM parameter to the Java JDBC web app to be traced:  
     ```
     -javaagent:c:\mypath\intrace-agent.jar=[gzip-true[exit-stack-trace-true
     ```
