@@ -117,4 +117,5 @@ The [Getting Started](Getting Started) page shows how to install your JDBC web a
 	  	<param-value>8087</param-value>
 	  </context-param>	
 ```
+
 3. Tell Grafana the host/port of the new InfluxDB by browsing to your Grafana instance at http://localhost:3000 and following [these instructions](http://docs.grafana.org/datasources/influxdb/).
