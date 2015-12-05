@@ -27,7 +27,7 @@ For simplicity, these instructions assume that your JDBC app and the wuqiSpank y
 
 5. View the SQL Sequence Diagrams at http://myserver.com:8080/wuqiSpank.  You must refresh your browser to see newly captured traces.
 
-# Step 3: SQL Performance
+# Step 3: SQL Performance Graphs
 After you finish the above instructions, wuqiSpank will show you SQL Sequence Diagrams, [like this](https://cloud.githubusercontent.com/assets/175773/7384195/864ce188-edf3-11e4-8435-b4af2654dc22.png).
 The following shows how to graph response time and throughput metrics for all SQL executed in your applications, [like this](https://cloud.githubusercontent.com/assets/175773/11609722/4bed6b8e-9b54-11e5-9707-7aa9490724b0.png).
 
