@@ -41,7 +41,7 @@ To simplify this doc, instructions assume that all four of the main components w
 
 3. Right click on [this link](https://raw.githubusercontent.com/eostermueller/wuqispank/master/wuqiSpank/src/main/resources/wuqiSpankSqlDash.json) to save a .json text file to your desktop.  
 
-4. Browse to your newly installed Grafana, which is at http://localhost:3000.  Use [these instructions](https://github.com/grafana/grafana/wiki/Export-Import-Dashboards) to import the above .json file into Grafana as a 'Dashboard.'
+4. Browse to your newly installed Grafana, which is at http://localhost:3000.  Use [these instructions](http://docs.grafana.org/reference/export_import/) to import the above .json file into Grafana as a 'Dashboard.'
 
 5. You should now see SQL response time and throughput metrics [like this](https://cloud.githubusercontent.com/assets/175773/11609722/4bed6b8e-9b54-11e5-9707-7aa9490724b0.png).
 
