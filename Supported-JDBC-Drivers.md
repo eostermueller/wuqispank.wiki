@@ -4,6 +4,6 @@ JDBC Driver    | Tested With | Notes
 --------|-----------|-----------
 Oracle|11g|Default configuration
 MySQL|5.1.31|
-HSQLDB|1.8.0.10|
+HSQLDB|1.8.0.10, 2.3.2|
 PostGres|9.2|
 DB2|10.5| Thanks to Craig Boyd for all the inTrace traces of activity from the DB2 JDBC driver.
